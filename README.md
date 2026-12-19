@@ -18,7 +18,7 @@ Architecting production **Multi-Agent AI workflows**, **schema-grounded Text-to-
 
 - 💼 **Associate Data Analytics L2 @ Publicis Sapient** (July 2021 – Present) · Delhi NCR, India (Open to Remote / Relocation)
 - 🎯 **Seeking:** **AI Engineering** & **Data Science** roles building autonomous agents, LLM platforms, and ML-driven data products
-- 🎓 **Education:** B.Tech in Computer Science & Engineering (**8.63 CGPA**) — MAIT (GGSIPU)
+- 🎓 **Education:** B.Tech in Computer Science & Engineering (**8.63 CGPA**), MAIT (GGSIPU)
 - 🏆 **Recognition:** **10x Consecutive Publicis Sapient AI & Data CoE Excellence Awards** · **Planogram Analysis Multi-Agent System featured on CrewAI's official LinkedIn** · **Perplexity AI Business Fellow**
 
 ---
@@ -36,21 +36,28 @@ Architecting production **Multi-Agent AI workflows**, **schema-grounded Text-to-
 
 ## 🏗️ Featured AI & Data Science Projects
 
-- **FrictionLens — Autonomous UX Audit & A/B Experimentation Engine**
+- **FrictionLens: Autonomous UX Audit & A/B Experimentation Engine**<br>
   Multi-agent **LangChain DeepAgents** + **Azure AI Foundry** pipeline that sends virtual customer personas into isolated **Azure Playwright** cloud browsers to log real UX friction and generate prioritized A/B test hypotheses, streamed live to a **Next.js** dashboard.
-- **AI Query Master — Schema-Grounded Enterprise Text-to-SQL**
-  Persona-driven Text-to-SQL over BigQuery (GA4), Adobe Target & Treasure Data CDP using **Vertex AI / Slingshot AI**, **RAG**, **MCP**, and **FastAPI** — delivering **0% raw PII exposure**, **~65% lower query cost** via GCS Query Vault caching, **5x contextual relevance**, and **95%+ faster SQL drafting**.
-- **Customer Semantic Representation (CSR) — Dual-Model Intelligence**
+
+- **AI Query Master: Schema-Grounded Enterprise Text-to-SQL**<br>
+  Persona-driven Text-to-SQL over BigQuery (GA4), Adobe Target & Treasure Data CDP using **Vertex AI / Slingshot AI**, **RAG**, **MCP**, and **FastAPI**, delivering **0% raw PII exposure**, **~65% lower query cost** via GCS Query Vault caching, **5x contextual relevance**, and **95%+ faster SQL drafting**.
+
+- **Customer Semantic Representation (CSR): Dual-Model Intelligence**<br>
   Azure App Service (**Next.js** + **FastAPI**) architecture separating **Azure AI Foundry** (30–40 attribute taxonomy & 7–8 audience rules) from **Microsoft Decision-1 / System One** (concurrent `[-1, +1]` evidence scoring), secured with Managed Identity and Application Insights + Log Analytics.
-- **Darkstore Inspector — Multimodal Agentic Visual Audit System**
+
+- **Darkstore Inspector: Multimodal Agentic Visual Audit System**<br>
   Autonomous **Python + Agno + multimodal Azure OpenAI** pipeline analyzing dark store shelf and bin imagery to detect spoilage, stockouts, and hygiene issues with traceable Markdown inspection reports.
-- **Planogram Analysis & Compliance — CrewAI Multi-Agent System**
+
+- **Planogram Analysis & Compliance: CrewAI Multi-Agent System**<br>
   Multi-agent retail AI workflow automating end-to-end execution from shelf image analysis to planogram compliance action planning (*Featured on CrewAI's Official LinkedIn*).
-- **ADAM — AI-Driven Analytics Management**
+
+- **ADAM: AI-Driven Analytics Management**<br>
   **CrewAI + Streamlit** multi-agent system integrating GA4 APIs, GTM APIs, and Selenium for automated tagging, QA verification, and analytics diagnostics.
-- **ML Multi-Touch Attribution & CDP Micro-Segmentation**
+
+- **ML Multi-Touch Attribution & CDP Micro-Segmentation**<br>
   Markov Chain MTA (Python + LLM layer) and Treasure Data CDP identity stitching powering **25+ omnichannel A/B journeys**, **~70% incremental sales growth**, and **23% lower cart abandonment**.
-- **Automated LLM Content Categorization & ETL Pipelines**
+
+- **Automated LLM Content Categorization & ETL Pipelines**<br>
   **LangChain + LLM** web classification paired with Python ETL and Power BI QA dashboards, saving **50+ manual hours/week**.
 
 ---
@@ -68,3 +75,13 @@ Architecting production **Multi-Agent AI workflows**, **schema-grounded Text-to-
 
 - ✍️ **CXOToday:** [Harnessing Gen AI for Document Hierarchies and Contextualizing Content for BFSI](https://cxotoday.com/newsletter/harnessing-gen-ai-for-document-hierarchies-and-contextualizing-content-for-bfsi/?es_id=dae447e0fd)
 - ✍️ **Analytics Vidhya:** [Gen AI Powered Data Insight Generation using LIDA](https://www.analyticsvidhya.com/blog/2024/06/gen-ai-powered-data-insight-generation-using-lida/)
+
+---
+
+<div align="center">
+
+**Exploring new opportunities in Agentic AI, AI Engineering, and Data Science.** Feel free to reach out to collaborate or discuss autonomous, production-grade AI systems.
+
+[Portfolio](https://ankit-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ankit-bajaj-data-analyst/) · [Email](mailto:ankitbajaj131@gmail.com)
+
+</div>
